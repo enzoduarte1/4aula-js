@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#botaoAdicionar {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+li button {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+span {
+    min-width: 30px;
+    text-align: center;
+    font-size: 20px;
+}

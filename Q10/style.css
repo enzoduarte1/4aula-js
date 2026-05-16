@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.formularioQuiz {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.grupoOpcao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#mensagemErro {
+    color: red;
+}
+
+#listaPerguntas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cardPergunta {
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.cardPergunta h2 {
+    margin-bottom: 15px;
+}
+
+.cardPergunta select {
+    width: 100%;
+    padding: 10px;
+}
+
+.respostaCorreta {
+    background-color: lightgreen;
+}
+
+.respostaErrada {
+    background-color: tomato;
+    color: white;
+}
